@@ -1,1 +1,5 @@
-No new opportunities, competitions, or events found today.
+<b>🛰️ Aerospace Opportunities Digest — 2026-12-15</b>
+
+<b>🏆 Competitions &amp; Hackathons</b>
+• <a href="https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/">NASA Data to Discovery Challenge</a>
+  <i>The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data. Participants aim to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.</i>
