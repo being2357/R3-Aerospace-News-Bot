@@ -1,5 +1,5 @@
-<b>🛰️ Aerospace Opportunities Digest — 2026-12-15</b>
+<b>🛰️ Aerospace Opportunities Digest — 2026-12-16</b>
 
-<b>🏆 Competitions &amp; Hackathons</b>
-• <a href="https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/">NASA Data to Discovery Challenge</a>
-  <i>The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data. Participants aim to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.</i>
+<b>🎓 Internships &amp; Student Opportunities</b>
+• <a href="https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/">Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors</a>
+  <i>NASA's Johnson Space Center recognized Fall 2026 interns and mentors through the JSC Intern Impact Award and Inspiring Mentor Award. The awards honor interns who demonstrate initiative, creativity, and technical expertise, along with the mentors who support them.</i>
